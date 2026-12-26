@@ -1,0 +1,5 @@
+lanes/
+screenshots/
+*.md
+README.md
+.vercel
