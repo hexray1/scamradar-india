@@ -1,0 +1,39 @@
+{
+  "background_color": "#0A101F",
+  "categories": [
+    "education",
+    "utilities",
+    "finance"
+  ],
+  "description": "Before you send money, check it. Free anti-scam checker for messages, links, phone numbers and UPI IDs, with voice readout.",
+  "dir": "ltr",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "192x192",
+      "src": "/icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "512x512",
+      "src": "/icon-512.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "512x512",
+      "src": "/icon-512.png",
+      "type": "image/png"
+    }
+  ],
+  "id": "/",
+  "lang": "en-IN",
+  "name": "ScamRadar India",
+  "orientation": "portrait",
+  "scope": "/",
+  "short_name": "ScamRadar",
+  "start_url": "/",
+  "theme_color": "#0A101F"
+}
